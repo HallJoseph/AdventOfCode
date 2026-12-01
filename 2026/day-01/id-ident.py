@@ -3,7 +3,6 @@
 import pandas as pd
 
 def solver(input: pd.DataFrame, part=1):
-    print(input)
     grouped = input.groupby("number")
     if part == 1:
         top3 = grouped.sum().sort_values(by='tally', ascending=False).head(3).index
